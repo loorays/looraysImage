@@ -189,6 +189,18 @@
       "icon": "ri:ri-equalizer-line"
     },
     {
+      "name": "Dillinger",
+      "url": "https://dillinger.io/",
+      "desc": "在线markdown编辑器",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/dillinger%E2%80%94%E2%80%94.png"
+    },
+    {
+      "name": "stackedit",
+      "url": "https://stackedit.cn/app",
+      "desc": "在线markdown编辑器",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/stackedit.png"
+    },
+    {
       "name": "MyFreeMp3",
       "url": "https://tools.liumingye.cn/music/#",
       "desc": "在线音乐播放与下载工具",
@@ -235,6 +247,116 @@
       "url": "https://www.meiguodizhi.com/",
       "desc": "美国/日本/英国地址生成器",
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/meiguodizhi.png"
+    }
+  ],
+  "nav_data_搜索常用": [
+    {
+      "name": "Google",
+      "url": "https://www.google.com",
+      "desc": "全球最大的搜索引擎",
+      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
+    },
+    {
+      "name": "Google Account",
+      "url": "https://myaccount.google.com/?pli=1",
+      "desc": "谷歌账户登录",
+      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
+    },
+    {
+      "name": "Google Payments Center",
+      "url": "https://payments.google.com/",
+      "desc": "谷歌支付中心",
+      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
+    },
+    {
+      "name": "Google Region Change",
+      "url": "https://policies.google.com/country-association-form?hl=en&source=policies-site",
+      "desc": "谷歌账户地区修改",
+      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
+    },
+    {
+      "name": "Google Mail",
+      "url": "https://mail.google.com",
+      "desc": "Google 邮箱",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/gmail.png"
+    },
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/games?hl=en",
+      "desc": "Google Play商店",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/google%20paly.png"
+    },
+    {
+      "name": "Google Drive",
+      "url": "https://drive.google.com/",
+      "desc": "谷歌云端云盘",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/google_drive.png"
+    },
+    {
+      "name": "Google Earth",
+      "url": "https://earth.google.com/web/",
+      "desc": "谷歌地球",
+      "icon": "si:googleearth"
+    },
+    {
+      "name": "NVIDIA",
+      "url": "https://www.nvidia.com/",
+      "desc": "NVIDIA官网",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/nvidia.png"
+    },
+    {
+      "name": "Microsoft ",
+      "url": "https://github.com/microsoft",
+      "desc": "Microsoft Github ",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/microsoft.png"
+    },
+    {
+      "name": "Loorays",
+      "url": "https://www.loorays.top",
+      "desc": "共享IT之美，共创机器未来！",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/loorays.png"
+    },
+    {
+      "name": "PicDliver",
+      "url": "https://img2cdn.loorays.top/",
+      "desc": "GitHub图片转CDN高速链接",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/loorays.png"
+    },
+    {
+      "name": "百度",
+      "url": "https://www.baidu.com",
+      "desc": "国内常用的搜索引擎",
+      "icon": "si:baidu"
+    },
+    {
+      "name": "必应",
+      "url": "https://www.bing.com",
+      "desc": "微软旗下的搜索引擎",
+      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/bing-color.svg"
+    },
+    {
+      "name": "百度翻译",
+      "url": "https://fanyi.baidu.com/mtpe-individual/multimodal?ext_channel=pcPinzhuan#",
+      "desc": "多语种翻译在线工具",
+      "icon": "fa:fa-solid fa-language"
+    },
+    {
+      "name": "网盘资料搜索",
+      "url": "https://www.alipansou.com",
+      "desc": "云盘资源在线搜索工具",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/毛利盘搜.ico"
+    },
+    {
+      "name": "淘宝网",
+      "url": "https://www.taobao.com/",
+      "desc": "国内购物平台",
+      "icon": "si:taobao"
+    },
+    {
+      "name": "京东商城",
+      "url": "https://www.jd.com/",
+      "desc": "国内购物平台",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/jd.ico"
     }
   ],
   "nav_data_影视娱乐": [
@@ -395,116 +517,6 @@
       "icon": "ri:ri-road-map-line"
     }
   ],
-  "nav_data_搜索常用": [
-    {
-      "name": "Google",
-      "url": "https://www.google.com",
-      "desc": "全球最大的搜索引擎",
-      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
-    },
-    {
-      "name": "Google Account",
-      "url": "https://myaccount.google.com/?pli=1",
-      "desc": "谷歌账户登录",
-      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
-    },
-    {
-      "name": "Google Payments Center",
-      "url": "https://payments.google.com/",
-      "desc": "谷歌支付中心",
-      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
-    },
-    {
-      "name": "Google Region Change",
-      "url": "https://policies.google.com/country-association-form?hl=en&source=policies-site",
-      "desc": "谷歌账户地区修改",
-      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/google-color.svg"
-    },
-    {
-      "name": "Google Mail",
-      "url": "https://mail.google.com",
-      "desc": "Google 邮箱",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/gmail.png"
-    },
-    {
-      "name": "Google Play",
-      "url": "https://play.google.com/store/games?hl=en",
-      "desc": "Google Play商店",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/google%20paly.png"
-    },
-    {
-      "name": "Google Drive",
-      "url": "https://drive.google.com/",
-      "desc": "谷歌云端云盘",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/google_drive.png"
-    },
-    {
-      "name": "Google Earth",
-      "url": "https://earth.google.com/web/",
-      "desc": "谷歌地球",
-      "icon": "si:googleearth"
-    },
-    {
-      "name": "NVIDIA",
-      "url": "https://www.nvidia.com/",
-      "desc": "NVIDIA官网",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/nvidia.png"
-    },
-    {
-      "name": "Microsoft ",
-      "url": "https://github.com/microsoft",
-      "desc": "Microsoft Github ",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/microsoft.png"
-    },
-    {
-      "name": "Loorays",
-      "url": "https://www.loorays.top",
-      "desc": "共享IT之美，共创机器未来！",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/loorays.png"
-    },
-    {
-      "name": "PicDliver",
-      "url": "https://img2cdn.loorays.top/",
-      "desc": "GitHub图片转CDN高速链接",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/loorays.png"
-    },
-    {
-      "name": "百度",
-      "url": "https://www.baidu.com",
-      "desc": "国内常用的搜索引擎",
-      "icon": "si:baidu"
-    },
-    {
-      "name": "必应",
-      "url": "https://www.bing.com",
-      "desc": "微软旗下的搜索引擎",
-      "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/bing-color.svg"
-    },
-    {
-      "name": "百度翻译",
-      "url": "https://fanyi.baidu.com/mtpe-individual/multimodal?ext_channel=pcPinzhuan#",
-      "desc": "多语种翻译在线工具",
-      "icon": "fa:fa-solid fa-language"
-    },
-    {
-      "name": "网盘资料搜索",
-      "url": "https://www.alipansou.com",
-      "desc": "云盘资源在线搜索工具",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/毛利盘搜.ico"
-    },
-    {
-      "name": "淘宝网",
-      "url": "https://www.taobao.com/",
-      "desc": "国内购物平台",
-      "icon": "si:taobao"
-    },
-    {
-      "name": "京东商城",
-      "url": "https://www.jd.com/",
-      "desc": "国内购物平台",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/jd.ico"
-    }
-  ],
   "nav_data_竞赛与刷题": [
     {
       "name": "力扣",
@@ -587,6 +599,12 @@
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/jupyter.png"
     },
     {
+      "name": "vscode",
+      "url": "https://code.visualstudio.com/",
+      "desc": "微软旗下编程IDE",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/vscode.png"
+    },
+    {
       "name": "开源中国",
       "url": "https://www.oschina.net",
       "desc": "开源社区(中国)",
@@ -597,6 +615,12 @@
       "url": "https://sourceforge.net",
       "desc": "全球知名的开源软件托管平台",
       "icon": "si:sourceforge"
+    },
+    {
+      "name": "M5stack",
+      "url": "https://m5stack.com/zh-cn/",
+      "desc": "乐鑫旗下的开源AI硬件",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/m5stack.png"
     },
     {
       "name": "Stack Overflow",
@@ -719,6 +743,12 @@
       "url": "https://developer.d-robotics.cc/",
       "desc": "开源具身智能平台",
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/地瓜派.png"
+    },
+    {
+      "name": "启元机器人",
+      "url": "https://www.primebot.com/about.html",
+      "desc": "以具身智能创造美好生活",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/qiyuan.png"
     },
     {
       "name": "钧舵机器人",
@@ -1239,6 +1269,12 @@
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/doubao.png"
     },
     {
+      "name": "硅基流动",
+      "url": "https://account.siliconflow.cn/zh/login",
+      "desc": "大模型API与AI云服务",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/guijilioudong.png"
+    },
+    {
       "name": "DeepSeek",
       "url": "https://www.deepseek.com",
       "desc": "国产高性能 AI 语言模型",
@@ -1267,6 +1303,12 @@
       "url": "https://www.volcengine.com",
       "desc": "火山引擎云原生与AI服务",
       "icon": "url:https://cdn.jsdmirror.com/gh/lobehub/lobe-icons@master/packages/static-svg/icons/bytedance-color.svg"
+    },
+    {
+      "name": "小智AI",
+      "url": "https://xiaozhi.me/",
+      "desc": "让智能体连接开源硬件",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/xiaozhi.png"
     },
     {
       "name": "AI工具国内代理商",
