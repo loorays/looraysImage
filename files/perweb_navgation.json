@@ -847,16 +847,22 @@
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/liuxing.png"
     },
     {
-      "name": "梵谷电子",
-      "url": "https://yiqikaifa.com/",
-      "desc": "让机器人 拥有反应力",
-      "icon": "url:https://yiqikaifa.com/media/logo.svg"
+      "name": "舞肌科技",
+      "url": "https://www.wuji.tech/zh/",
+      "desc": "舞肌灵巧手",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/wuji.png"
     },
     {
       "name": "强脑灵巧手",
       "url": "https://www.brainco-hz.com/docs/revolimb-hand/revo3/parameters.html",
       "desc": "强脑灵巧手revo3",
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/qiangnnao.png"
+    },
+    {
+      "name": "梵谷电子",
+      "url": "https://yiqikaifa.com/",
+      "desc": "让机器人 拥有反应力",
+      "icon": "url:https://yiqikaifa.com/media/logo.svg"
     },
     {
       "name": "镜识科技",
