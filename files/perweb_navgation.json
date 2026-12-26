@@ -213,6 +213,12 @@
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/dillinger%E2%80%94%E2%80%94.png"
     },
     {
+      "name": "联通云盘",
+      "url": "https://pan.wo.cn/login?redirect=%2Fpan%2Ffile_list%2Fall",
+      "desc": "联通云盘2TB",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/%E8%81%94%E9%80%9A%E4%BA%91%E7%9B%98.png"
+    },
+    {
       "name": "emojis",
       "url": "https://emojicopy.com/",
       "desc": "emojis 图标大全",
@@ -541,6 +547,12 @@
       "icon": "fa:fa-solid fa-clapperboard"
     },
     {
+      "name": "蜘蛛侠3D游戏",
+      "url": "https://swingverse.app/",
+      "desc": "swingverse在线蜘蛛侠3D游戏",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/swinggverse.png"
+    },
+    {
       "name": "虚拟与现实VR全景",
       "url": "https://www.utovr.com",
       "desc": "VR全景视频与图片展示",
@@ -847,22 +859,16 @@
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/liuxing.png"
     },
     {
-      "name": "舞肌科技",
-      "url": "https://www.wuji.tech/zh/",
-      "desc": "舞肌灵巧手",
-      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/wuji.png"
+      "name": "梵谷电子",
+      "url": "https://yiqikaifa.com/",
+      "desc": "让机器人 拥有反应力",
+      "icon": "url:https://yiqikaifa.com/media/logo.svg"
     },
     {
       "name": "强脑灵巧手",
       "url": "https://www.brainco-hz.com/docs/revolimb-hand/revo3/parameters.html",
       "desc": "强脑灵巧手revo3",
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/qiangnnao.png"
-    },
-    {
-      "name": "梵谷电子",
-      "url": "https://yiqikaifa.com/",
-      "desc": "让机器人 拥有反应力",
-      "icon": "url:https://yiqikaifa.com/media/logo.svg"
     },
     {
       "name": "镜识科技",
@@ -941,6 +947,12 @@
       "url": "https://vuejs.org",
       "desc": "渐进式 JavaScript framework",
       "icon": "si:vuedotjs"
+    },
+    {
+      "name": "three.js",
+      "url": "https://threejs.org/",
+      "desc": "JavaScripts 3D视觉库",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/threejs.png"
     },
     {
       "name": "Upstash",
