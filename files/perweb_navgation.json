@@ -623,6 +623,12 @@
       "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/urdfviewer.png"
     },
     {
+      "name": "MjLab",
+      "url": "https://mujocolab.github.io/mjlab/main/index.html#",
+      "desc": "轻量级的开源机器人强化学习框架",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/mjlab_20261231144002.png"
+    },
+    {
       "name": "MuJoCo web",
       "url": "https://mujoco.org/",
       "desc": "Google DeepMind 浏览器物理仿真MuJoCo",
@@ -929,6 +935,12 @@
       "url": "https://pytorch-cn.readthedocs.io/zh/latest",
       "desc": "深度学习框架官方中文指南",
       "icon": "url:https://cdn.jsdmirror.com/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg"
+    },
+    {
+      "name": "云卓科技",
+      "url": "https://www.skydroid.xin/",
+      "desc": "无人机/机器人遥控器",
+      "icon": "url:https://cdn.jsdmirror.com/gh/loorays/looraysImage@main/logo/yunzhuo_20261231160757.png"
     },
     {
       "name": "微雪电子",
